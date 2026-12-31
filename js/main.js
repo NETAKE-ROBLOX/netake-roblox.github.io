@@ -251,7 +251,7 @@ function applyDesign() {
 function render() {
   applyDesign();
   const icon = safeImg(data.icon);
-  app.innerHTML = `${header()}${(VIEWS[view] || homeView)()}<footer class="wrap">${icon ? `<img src="${esc(icon)}" alt="">` : ''}© ${new Date().getFullYear()} ${esc(data.brand)}</footer>`;
+  app.innerHTML = `${header()}${(VIEWS[view] || homeView)()}<footer class="wrap">${icon ? `<img src="${esc(icon)}" alt="">` : ''}© ${Math.max(2027, new Date().getFullYear())} ${esc(data.brand)}</footer>`;
   paint();
 }
 let rq = 0;
